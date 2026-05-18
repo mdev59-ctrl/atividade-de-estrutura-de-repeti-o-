@@ -1,14 +1,17 @@
  
-let num = Number(prompt("Digite um número:"));
-let mensagem= "";
+let numero;
+let soma = 0;
+let contador = 0;
 
-while (isNaN(num)) {
-    alert("Você não digitou um número válido.")
+while (true) {
+  numero = Number(prompt("Digite um número (0 para parar):"));
+
+  if (numero === 0) {
+    break;
+  }
+
+  soma += numero;
+  contador++;
 }
 
-  let mul;
-  for(let i = 1 ;i <= 10; i++) {
-    mul = num * i
-    mensagem += (`${num} x ${i} = ${mul} \n`)
-  }
-  alert(mensagem);
+alert("Soma dos números: " + soma + "\nQuantidade de números digitados: " + contador);
