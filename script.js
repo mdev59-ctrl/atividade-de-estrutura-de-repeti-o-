@@ -1,11 +1,14 @@
  
-let mensagem = ""; 
-let soma = 0 
+let num = Number(prompt("Digite um número:"));
+let mensagem= "";
 
-for(let i = 1; i <= 10; i ++ ) {
-    soma = soma + i 
-    mensagem = mensagem + (`${soma - i} + ${i} = ${soma};`)
-
-
+while (isNaN(num)) {
+    alert("Você não digitou um número válido.")
 }
-alert(mensagem)
+
+  let mul;
+  for(let i = 1 ;i <= 10; i++) {
+    mul = num * i
+    mensagem += (`${num} x ${i} = ${mul} \n`)
+  }
+  alert(mensagem);
